@@ -1,3 +1,5 @@
+![Chatter Studio](Retro%20Pixel%20Computer%20and%20Microphone.png)
+
 # Chatter Studio
 
 **HI-Slop Software** — Human intelligence. Artificial assistance. Questionable supervision.
